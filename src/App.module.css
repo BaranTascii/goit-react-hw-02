@@ -1,0 +1,9 @@
+.container {
+  background-color: #000;
+  color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+  text-align: center;
+  width: 400px;
+}

@@ -1,0 +1,32 @@
+.options {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #ff7f32; /* mat turuncu */
+  color: #ffffff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  background-color: #e66d1f; /* koyu turuncu hover */
+  transform: translateY(-2px);
+}
+
+.reset {
+  background-color: #333333; /* reset için koyu gri */
+}
+
+.reset:hover {
+  background-color: #555555;
+}
